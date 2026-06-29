@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777227369478",
+    "project_id": "adoptme-main-a6807",
+    "storage_bucket": "adoptme-main-a6807.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777227369478:android:783f41833221a924745787",
+        "android_client_info": {
+          "package_name": "com.example.adoptme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKJfzbCYJAgpDBodZBRgKyDuuTln6T1_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

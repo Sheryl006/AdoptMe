@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+       <color name="black">#FF000000</color>
+       <color name="white">#FFFFFFFF</color>
+        <color name="teal_primary">#4E7C7A</color>
+        <color name="cream_secondary">#E8DCCB</color>
+        <color name="accent_gold">#B5895A</color>
+        <color name="text_dark">#2B2B2B</color>
+        <color name="gray_hint">#888888</color>
+        <color name="transparent">#00000000</color>
+    <color name="teal_dark">#2A5452</color>
+    <color name="sand_accent">#B5895A</color>
+    <color name="text_muted">#7A6A52</color>
+
+</resources>
